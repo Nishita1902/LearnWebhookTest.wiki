@@ -1,0 +1,5 @@
+Welcome to the Learn Webhook Test wiki! Essay on Environmental Pollution
+Introduction -
+The environment is the surrounding of an organism. The environment in which an organism lives is made up of various components like air, water, land, etc. These components are found in fixed proportions to create a harmonious balance in the environment for the organism to live in. Any kind of undesirable and unwanted change in the proportions of these components can be termed as pollution. This issue is increasing with every passing year. It is an issue that creates economic, physical, and social troubles. The environmental problem that is worsening with each day needs to be addressed so that its harmful effects on humans as well as the planet can be discarded. 
+Causes of Environmental Pollution-
+ With the rise of the industries and the migration of people from villages to cities in search of employment, there has been a regular increase in the problem of proper housing and unhygienic living conditions. These reasons have given rise to factors that cause pollution. Environmental pollution is of five basic types namely, Air, Water, Soil, and Noise pollution.
